@@ -68,11 +68,11 @@ I'm a Computer Science student focused on software engineering and backend devel
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Reda-Alqatifi&show_icons=true&hide_border=true&hide_title=true&count_private=true&theme=graywhite"
+    src="https://github-readme-stats.vercel.app/api?username=Reda-Alqatifi&show_icons=true&hide_border=true&hide_title=true&count_private=true&theme=transparent"
     alt="GitHub statistics for Reda-Alqatifi"
     height="150">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reda-Alqatifi&layout=compact&hide_border=true&hide_title=true&langs_count=6&theme=graywhite"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reda-Alqatifi&layout=compact&hide_border=true&hide_title=true&langs_count=6&theme=transparent"
     alt="Most used languages by Reda-Alqatifi"
     height="150">
 </p>
